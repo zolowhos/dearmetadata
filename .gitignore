@@ -1,0 +1,7 @@
+*.dat
+*.dmp
+*.bz2
+out/
+__pycache__/
+bin/
+obj/

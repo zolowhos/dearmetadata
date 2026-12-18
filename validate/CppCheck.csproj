@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+  </PropertyGroup>
+
+  <!--
+    NuGet builds of LibCpp2IL are too old (v24-29 metadata only).
+    Clone https://github.com/SamboyCoding/Cpp2IL (dev branch) and point the
+    reference below at LibCpp2IL's csproj, e.g.:
+      <ProjectReference Include="..\Cpp2IL\LibCpp2IL\LibCpp2IL.csproj" />
+  -->
+  <ItemGroup>
+    <ProjectReference Include="$(CPP2IL_DIR)\LibCpp2IL\LibCpp2IL.csproj" />
+  </ItemGroup>
+
+</Project>

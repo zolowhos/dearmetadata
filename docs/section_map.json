@@ -1,0 +1,164 @@
+{
+ "build": "2026-12-11",
+ "engine": "6000.0.67f1",
+ "metadataVersion": 31,
+ "fileSize": 41451940,
+ "eof": "0x27881A4",
+ "sections": [
+  {
+   "name": "stringLiteral",
+   "offset": "0x150",
+   "size": "0x6FA90"
+  },
+  {
+   "name": "stringLiteralData",
+   "offset": "0x6FBE0",
+   "size": "0x1F6FD8"
+  },
+  {
+   "name": "string",
+   "offset": "0x266BB8",
+   "size": "0x87BD8C"
+  },
+  {
+   "name": "events",
+   "offset": "0xAE2944",
+   "size": "0x6528"
+  },
+  {
+   "name": "properties",
+   "offset": "0xAE8E6C",
+   "size": "0xE9A5C"
+  },
+  {
+   "name": "methods",
+   "offset": "0xBD28C8",
+   "size": "0xBE91E8"
+  },
+  {
+   "name": "parameterDefaultValues",
+   "offset": "0x17BBAB0",
+   "size": "0x1BBB8"
+  },
+  {
+   "name": "fieldDefaultValues",
+   "offset": "0x17D7668",
+   "size": "0x68778"
+  },
+  {
+   "name": "fieldAndParameterDefaultValueData",
+   "offset": "0x183FDE0",
+   "size": "0x6F718"
+  },
+  {
+   "name": "fieldMarshaledSizes",
+   "offset": "0x18AF4F8",
+   "size": "0x25110"
+  },
+  {
+   "name": "parameters",
+   "offset": "0x18D4608",
+   "size": "0x40FD40"
+  },
+  {
+   "name": "fields",
+   "offset": "0x1CE4348",
+   "size": "0x1F776C"
+  },
+  {
+   "name": "genericParameters",
+   "offset": "0x1EDBAB4",
+   "size": "0x38080"
+  },
+  {
+   "name": "genericParameterConstraints",
+   "offset": "0x1F13B34",
+   "size": "0x3410"
+  },
+  {
+   "name": "genericContainers",
+   "offset": "0x1F16F44",
+   "size": "0x1FE50"
+  },
+  {
+   "name": "nestedTypes",
+   "offset": "0x1F36D94",
+   "size": "0xE7B0"
+  },
+  {
+   "name": "interfaces",
+   "offset": "0x1F45544",
+   "size": "0xFCDC"
+  },
+  {
+   "name": "vtableMethods",
+   "offset": "0x1F55220",
+   "size": "0x1B340C"
+  },
+  {
+   "name": "interfaceOffsets",
+   "offset": "0x210862C",
+   "size": "0x507E8"
+  },
+  {
+   "name": "typeDefinitions",
+   "offset": "0x2158E14",
+   "size": "0x335C18"
+  },
+  {
+   "name": "images",
+   "offset": "0x248EA2C",
+   "size": "0x2260"
+  },
+  {
+   "name": "assemblies",
+   "offset": "0x2490C8C",
+   "size": "0x3700"
+  },
+  {
+   "name": "fieldRefs",
+   "offset": "0x249438C",
+   "size": "0x5070"
+  },
+  {
+   "name": "referencedAssemblies",
+   "offset": "0x24993FC",
+   "size": "0x18A8"
+  },
+  {
+   "name": "attributeData",
+   "offset": "0x249ACA4",
+   "size": "0x1DC9F0"
+  },
+  {
+   "name": "attributeDataRange",
+   "offset": "0x2677694",
+   "size": "0xC6BC8"
+  },
+  {
+   "name": "unresolvedVirtualCallParameterTypes",
+   "offset": "0x273E25C",
+   "size": "0x294AC"
+  },
+  {
+   "name": "unresolvedVirtualCallParameterRanges",
+   "offset": "0x2767708",
+   "size": "0x1D2B8"
+  },
+  {
+   "name": "windowsRuntimeTypeNames",
+   "offset": "0x27849C0",
+   "size": "0x0"
+  },
+  {
+   "name": "windowsRuntimeStrings",
+   "offset": "0x27849C0",
+   "size": "0x0"
+  },
+  {
+   "name": "exportedTypeDefinitions",
+   "offset": "0x27849C0",
+   "size": "0x37E4"
+  }
+ ]
+}
